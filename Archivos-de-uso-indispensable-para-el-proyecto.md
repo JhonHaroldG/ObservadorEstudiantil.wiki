@@ -1,1 +1,0 @@
-Archivos críticos del proyecto
